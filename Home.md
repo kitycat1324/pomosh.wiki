@@ -8,11 +8,11 @@ Welcome to the pomosh wiki!
 Не копируйте кнопку целиком, создайте базовый стиль.
 В XML: Создайте _файл res/drawable/btn_background.xml (shape)_ для скруглений и заливки. Затем в styles.xml опишите:
 xml
-<style name="Widget.MyApp.Button" parent="Widget.MaterialComponents.Button">
-    <item name="cornerRadius">8dp</item>
-    <item name="backgroundTint">@color/brand_primary</item>
-    <item name="android:textAppearance">@style/TextAppearance.MyApp.Button</item>
-</style>
+`<style name="Widget.MyApp.Button" parent="Widget.MaterialComponents.Button">`
+    `<item name="cornerRadius">8dp</item>`
+    `<item name="backgroundTint">@color/brand_primary</item>`
+    `<item name="android:textAppearance">@style/TextAppearance.MyApp.Button</item>`
+`</style>`
 
 ## 3. Текстовые компоненты
 Вместо того чтобы каждый раз настраивать TextView, создайте именованные стили, соответствующие названиям в Figma (например, Headline 1, Body Regular):
