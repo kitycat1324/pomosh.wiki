@@ -16,7 +16,7 @@ class MainActivity : AppCompatActivity() {
     }
 
 ### название переменных для входа
-`
+### 
     private fun setupLoginScreen() {
         val editLogin = findViewById<TextInputEditText>(R.id.editTextLoginEmail)
         val editPassword = findViewById<TextInputEditText>(R.id.editTextLoginPassword)
@@ -24,10 +24,9 @@ class MainActivity : AppCompatActivity() {
         val btnLogin = findViewById<MaterialButton>(R.id.btnLogin)
         val tvForgotPassword = findViewById<TextView>(R.id.tvForgotPassword)
         val tvOpenRegister = findViewById<TextView>(R.id.tvOpenRegister)
-
         btnLogin.setOnClickListener {
             val email = editLogin.text.toString().trim()
-            val password = editPassword.text.toString().trim()`
+            val password = editPassword.text.toString().trim()
 ### //сообщения 
             if (email.isEmpty()) {
                 Toast.makeText(this, "Введите username или email", Toast.LENGTH_SHORT).show()
