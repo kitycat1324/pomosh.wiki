@@ -64,7 +64,7 @@ class MainActivity : AppCompatActivity() {
     }
     
 ### //название переменных экран регистрации
-
+### 
     
 private fun setupRegistrationScreen() {
         val firstName = findViewById<TextInputEditText>(R.id.editTextFirstName)
