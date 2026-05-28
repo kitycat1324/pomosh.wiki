@@ -16,6 +16,7 @@ class MainActivity : AppCompatActivity() {
     }
 
 ### название переменных для входа
+``
     private fun setupLoginScreen() {
         val editLogin = findViewById<TextInputEditText>(R.id.editTextLoginEmail)
         val editPassword = findViewById<TextInputEditText>(R.id.editTextLoginPassword)
